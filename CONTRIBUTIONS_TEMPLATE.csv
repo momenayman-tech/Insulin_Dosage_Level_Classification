@@ -1,7 +1,0 @@
-﻿Member Name,Student ID,Assigned Task,Branch,Pull Request / Commit Link,Contribution Evidence,Peer Evaluation
-Member 1,,"Dataset loading, cleaning, and data documentation",data-cleaning,,,
-Member 2,,EDA and feature engineering,eda-features,,,
-Member 3,,Model experiments and comparison,model-training,,,
-Member 4,,"GridSearchCV, metrics, and error analysis",tuning-evaluation,,,
-Member 5,,Streamlit GUI and user guide,gui-report,,,
-Member 6,,"Integration, README, report, and quality review",integration-docs,,,
